@@ -21,7 +21,7 @@ I specialize in:
 ## 🌐 Connect with Me
 - 📧 Email: *amritheshvenugopalan@gmail.com*  
 - 💼 LinkedIn: [LinkedIn](linkedin.com/in/amrithesh-k-507786264)  
-- 🌍 Portfolio: [Portfolio]((https://portfolio-amrithesh.netlify.app/))
+- 🌍 Portfolio: [Portfolio]([linkedin.com/in/amrithesh-k-507786264](https://portfolio-amrithesh.netlify.app/))
 
 ---
 ✨ Thanks for visiting my profile! Feel free to explore my repos and reach out if you'd like to collaborate.
