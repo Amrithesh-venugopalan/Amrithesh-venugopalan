@@ -18,17 +18,10 @@ I specialize in:
 
 ---
 
-## 📊 GitHub Stats
-![Amrithesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=Amrithesh-venugopalan&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Amrithesh-venugopalan&layout=compact&theme=tokyonight)
-
----
-
 ## 🌐 Connect with Me
-- 📧 Email: *your.email@example.com*  
-- 💼 LinkedIn: [Your LinkedIn](https://linkedin.com/in/your-profile)  
-- 🌍 Portfolio: [yourwebsite.com](https://yourwebsite.com)  
+- 📧 Email: *amritheshvenugopalan@gmail.com*  
+- 💼 LinkedIn: [Your LinkedIn](linkedin.com/in/amrithesh-k-507786264)  
+- 🌍 Portfolio: [yourwebsite.com]((https://portfolio-amrithesh.netlify.app/))
 
 ---
 ✨ Thanks for visiting my profile! Feel free to explore my repos and reach out if you'd like to collaborate.
